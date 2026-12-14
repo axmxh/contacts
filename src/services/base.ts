@@ -1,5 +1,5 @@
 const BASE_URL: string =
-	process.env.REACT_APP_BASE_URL || 'https://reqres.in/api';
+	import.meta.env.VITE_BASE_URL || 'https://reqres.in/api';
 
 interface Header {
 	'Content-Type'?: string;
